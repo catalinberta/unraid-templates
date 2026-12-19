@@ -11,13 +11,13 @@
   <Overview>AI Bot Platform - Easy GPT bot creation for Whatsapp, Discord, Telegram and soon other platforms. Features: Vector Search (RAG), Easy management via UI.</Overview>
   <Category>Other: Status:Beta</Category>
   <WebUI>http://[IP]:[PORT:5002]</WebUI>
-  <Icon>https://catalinberta.com/files/panko/logos/default-round.png</Icon>
+  <Icon>https://raw.githubusercontent.com/catalinberta/unraid-templates/master/images/panko-gpt-icon.png</Icon>
   <DonateLink>https://www.paypal.com/donate/?hosted_button_id=42KHL5J2X3ASQ</DonateLink>
   <DonateText>If you like my work please consider Donating.</DonateText>
-  <Screenshot>https://catalinberta.com/files/panko/panko-gpt/screenshots/01-homepage.png</Screenshot>
-  <Screenshot>https://catalinberta.com/files/panko/panko-gpt/screenshots/02-create-form.png</Screenshot>
-  <Screenshot>https://catalinberta.com/files/panko/panko-gpt/screenshots/03-create-vector-search.png</Screenshot>
-  <Screenshot>https://catalinberta.com/files/panko/panko-gpt/screenshots/04-settings.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/catalinberta/unraid-templates/master/images/panko-gpt-screenshot.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/catalinberta/unraid-templates/master/images/panko-gpt-screenshot-2.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/catalinberta/unraid-templates/master/images/panko-gpt-screenshot-3.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/catalinberta/unraid-templates/master/images/panko-gpt-screenshot-4.png</Screenshot>
   <Config Name="PORT" Target="5002" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">5002</Config>
   <Config Name="MONGO_ATLAS_PUBLIC_KEY" Target="MONGO_ATLAS_PUBLIC_KEY" Default="" Mode="" Description="You can use the free tier from MongoDB Atlas" Type="Variable" Display="always" Required="true" Mask="false" />
   <Config Name="MONGO_ATLAS_PRIVATE_KEY" Target="MONGO_ATLAS_PRIVATE_KEY" Default="" Mode="" Description="IMPORTANT: Ensure the API Keys have 'Organization Owner' permissions (tutorial how to obtain these keys: https://tinyurl.com/25tesjpn)" Type="Variable" Display="always" Required="true" Mask="false" />
